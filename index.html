@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ORVO | Welcome</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <main class="container">
+
+        <div class="brand">
+            <div class="logo">O</div>
+            <h1>ORVO<span>.</span></h1>
+            <p>One Platform. Every Possibility.</p>
+        </div>
+
+        <section class="auth-card">
+
+            <div class="tabs">
+                <button id="loginTab" class="tab active">
+                    Login
+                </button>
+
+                <button id="signupTab" class="tab">
+                    Create Account
+                </button>
+            </div>
+
+            <!-- LOGIN -->
+
+            <form id="loginForm">
+
+                <h2>Welcome back</h2>
+                <p class="subtitle">
+                    Sign in to continue to your ORVO workspace.
+                </p>
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+                <label>Password</label>
+
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="button" class="show-password"
+                        data-target="loginPassword">Show</button>
+                </div>
+
+                <div class="forgot-row">
+                    <button type="button" id="forgotPassword">
+                        Forgot password?
+                    </button>
+                </div>
+
+                <button type="submit" class="main-button">
+                    Login to ORVO →
+                </button>
+
+            </form>
+
+            <!-- SIGNUP -->
+
+            <form id="signupForm" class="hidden">
+
+                <h2>Create your account</h2>
+
+                <p class="subtitle">
+                    Start building a smarter business.
+                </p>
+
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Your full name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label>Email Address</label>
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                >
+
+                <label>Password</label>
+                <div class="password-box">
+                    <input
+                        type="password"
+                        id="signupPassword"
+                        placeholder="At least 8 characters"
+                        minlength="8"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <button type="button" class="show-password"
+                        data-target="signupPassword">Show</button>
+                </div>
+
+                <label>Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Enter password again"
+                    minlength="8"
+                    autocomplete="new-password"
+                    required
+                >
+
+                <button type="submit" class="main-button">
+                    Create ORVO Account →
+                </button>
+
+            </form>
+
+            <div id="message" class="message" aria-live="polite"></div>
+
+            <div class="secure-note">
+                <span>✦</span>
+                Your workspace. Your control.
+            </div>
+
+        </section>
+
+        <footer>
+            © 2026 ORVO. All rights reserved.
+        </footer>
+
+    </main>
+
+    <!-- AUTHENTICATED SCREEN -->
+
+    <section id="successScreen" class="success-screen hidden">
+
+        <div class="success-logo">O</div>
+
+        <h1>Welcome to ORVO.</h1>
+
+        <p id="welcomeText">
+            Your account is ready.
+        </p>
+
+        <div class="profile-card">
+            <p>ACCOUNT STATUS</p>
+            <h3>Successfully authenticated</h3>
+        </div>
+
+        <button id="continueButton" class="main-button">
+            Continue to ORVO →
+        </button>
+
+        <button id="logoutButton" class="logout-button">
+            Logout
+        </button>
+
+    </section>
+
+</body>
+</html>
